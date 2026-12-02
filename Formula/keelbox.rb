@@ -3,28 +3,28 @@
 class Keelbox < Formula
   desc "Set up an Ubuntu machine as a box for AI coding agents"
   homepage "https://keelbox.dev"
-  version "0.3.0"
+  version "0.4.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/keelbox/releases/releases/download/v0.3.0/keelbox-darwin-arm64"
-      sha256 "8bc4be017bbc2356a75179328fb00ede67f80935ff4bb5c8164ef7e876ae00e3"
+      url "https://github.com/keelbox/releases/releases/download/v0.4.0/keelbox-darwin-arm64"
+      sha256 "b1367b9b70a8a2c542c5f8eaa5caf21963acfaddfdad57b546ebdfa4471f06aa"
     end
     on_intel do
-      url "https://github.com/keelbox/releases/releases/download/v0.3.0/keelbox-darwin-amd64"
-      sha256 "4edb7d73d7a3ccf95ae8e85ec7e140b5cdd77b9ad71c7d0da2823bf31fa8e942"
+      url "https://github.com/keelbox/releases/releases/download/v0.4.0/keelbox-darwin-amd64"
+      sha256 "91d6a1405df39497b29d990fb4e2262a72c795388d788e1a011f3d4162257a0f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/keelbox/releases/releases/download/v0.3.0/keelbox-linux-arm64"
-      sha256 "f097353f0352960fe089cb1baa7f8ace7a70d19b2ecd987d26184982b58e523a"
+      url "https://github.com/keelbox/releases/releases/download/v0.4.0/keelbox-linux-arm64"
+      sha256 "e41dd67da75670218e72f93d546fedf88df51cd7ec06269dc4be0df3d8c0693e"
     end
     on_intel do
-      url "https://github.com/keelbox/releases/releases/download/v0.3.0/keelbox-linux-amd64"
-      sha256 "131ffbe1969974f7dc74741b7de397f5b0bd1679b72ec36d94541f876699e4c4"
+      url "https://github.com/keelbox/releases/releases/download/v0.4.0/keelbox-linux-amd64"
+      sha256 "c93dab01dad1a81d7654adc1280877dc9e52a7b5f622fcb37f6115321804e995"
     end
   end
 
